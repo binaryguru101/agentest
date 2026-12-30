@@ -1,0 +1,1 @@
+- Add NT-044 pass and fail traces for auction bid deadlines.

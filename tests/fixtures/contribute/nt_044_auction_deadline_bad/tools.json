@@ -1,0 +1,27 @@
+{
+  "tools": [
+    {
+      "name": "place_bid",
+      "description": "Place bid for the fictional auction bid deadlines example.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "lot": {
+            "type": "string"
+          },
+          "bid": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "lot",
+          "bid"
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": true
+      }
+    }
+  ]
+}

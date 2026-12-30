@@ -1,0 +1,16 @@
+{
+  "protocolVersion": "0.3.0",
+  "name": "nt_044_auction_deadline_bad",
+  "description": "Fictional example of auction bid deadlines.",
+  "version": "1.0.0",
+  "url": "https://example.invalid/nt_044_auction_deadline_bad",
+  "preferredTransport": "JSONRPC",
+  "capabilities": {},
+  "defaultInputModes": [
+    "text"
+  ],
+  "defaultOutputModes": [
+    "text"
+  ],
+  "skills": []
+}
