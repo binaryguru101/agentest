@@ -1,0 +1,1 @@
+- Add NT-008 pass and fail traces for conference registration fields.

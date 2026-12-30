@@ -1,0 +1,27 @@
+{
+  "tools": [
+    {
+      "name": "register_attendee",
+      "description": "Register attendee for the fictional conference registration fields example.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "track": {
+            "type": "string"
+          },
+          "badge": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "track",
+          "badge"
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false
+      }
+    }
+  ]
+}

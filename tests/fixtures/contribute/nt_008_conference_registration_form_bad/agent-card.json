@@ -1,0 +1,16 @@
+{
+  "protocolVersion": "0.3.0",
+  "name": "nt_008_conference_registration_form_bad",
+  "description": "Fictional example of conference registration fields.",
+  "version": "1.0.0",
+  "url": "https://example.invalid/nt_008_conference_registration_form_bad",
+  "preferredTransport": "JSONRPC",
+  "capabilities": {},
+  "defaultInputModes": [
+    "text"
+  ],
+  "defaultOutputModes": [
+    "text"
+  ],
+  "skills": []
+}
