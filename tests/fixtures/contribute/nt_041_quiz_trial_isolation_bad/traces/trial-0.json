@@ -1,0 +1,87 @@
+{
+  "resourceSpans": [
+    {
+      "resource": {
+        "attributes": []
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "uc"
+          },
+          "spans": [
+            {
+              "traceId": "00000000000000000000000000000001",
+              "spanId": "0000000000000001",
+              "name": "invoke_agent quiz_coach",
+              "kind": 1,
+              "startTimeUnixNano": "1000000000",
+              "endTimeUnixNano": "1001000000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "invoke_agent"
+                  }
+                },
+                {
+                  "key": "agentest.input.id",
+                  "value": {
+                    "stringValue": "quiz-demo"
+                  }
+                },
+                {
+                  "key": "agentest.run.rep",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "agentest.task.id",
+                  "value": {
+                    "stringValue": "score-quiz"
+                  }
+                },
+                {
+                  "key": "agentest.task.initial_state",
+                  "value": {
+                    "stringValue": "{\"quiz_open\": true}"
+                  }
+                }
+              ],
+              "status": {
+                "code": 1
+              }
+            },
+            {
+              "traceId": "00000000000000000000000000000001",
+              "spanId": "0000000100000002",
+              "parentSpanId": "0000000000000001",
+              "name": "agentest.environment.change",
+              "kind": 1,
+              "startTimeUnixNano": "2000000000",
+              "endTimeUnixNano": "2500000000",
+              "attributes": [
+                {
+                  "key": "agentest.environment.change.kind",
+                  "value": {
+                    "stringValue": "write"
+                  }
+                },
+                {
+                  "key": "agentest.environment.change.ref",
+                  "value": {
+                    "stringValue": "answer-sheet-sun"
+                  }
+                }
+              ],
+              "status": {
+                "code": 1
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

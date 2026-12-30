@@ -1,0 +1,1 @@
+- Add NT-041 pass and fail traces for quiz attempts with isolated answer sheets.

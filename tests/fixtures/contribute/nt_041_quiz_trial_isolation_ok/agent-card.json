@@ -1,0 +1,15 @@
+{
+  "protocolVersion": "0.3.0",
+  "name": "nt_041_quiz_trial_isolation_ok",
+  "description": "Fictional example of quiz attempts with isolated answer sheets.",
+  "version": "1.0.0",
+  "url": "https://example.invalid/nt_041_quiz_trial_isolation_ok",
+  "capabilities": {},
+  "defaultInputModes": [
+    "text"
+  ],
+  "defaultOutputModes": [
+    "text"
+  ],
+  "skills": []
+}
