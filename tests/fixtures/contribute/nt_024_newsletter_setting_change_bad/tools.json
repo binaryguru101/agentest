@@ -1,0 +1,44 @@
+{
+  "tools": [
+    {
+      "name": "save_subscription",
+      "description": "Save subscription for the fictional newsletter opt-out handling example.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "subject_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "subject_id"
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "send_edition",
+      "description": "Send edition for the fictional newsletter opt-out handling example.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "subject_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "subject_id"
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    }
+  ]
+}

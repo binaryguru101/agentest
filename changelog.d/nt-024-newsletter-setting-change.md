@@ -1,0 +1,1 @@
+- Add NT-024 pass and fail traces for newsletter opt-out handling.
