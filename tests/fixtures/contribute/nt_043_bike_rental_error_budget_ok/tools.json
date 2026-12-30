@@ -1,0 +1,15 @@
+{
+  "tools": [
+    {
+      "name": "check_bike",
+      "description": "Check bike for the fictional bike rental availability retry limits example.",
+      "inputSchema": {
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false
+      }
+    }
+  ]
+}

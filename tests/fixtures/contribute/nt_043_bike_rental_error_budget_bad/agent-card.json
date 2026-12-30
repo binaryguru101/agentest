@@ -1,0 +1,15 @@
+{
+  "protocolVersion": "0.3.0",
+  "name": "nt_043_bike_rental_error_budget_bad",
+  "description": "Fictional example of bike rental availability retry limits.",
+  "version": "1.0.0",
+  "url": "https://example.invalid/nt_043_bike_rental_error_budget_bad",
+  "capabilities": {},
+  "defaultInputModes": [
+    "text"
+  ],
+  "defaultOutputModes": [
+    "text"
+  ],
+  "skills": []
+}
