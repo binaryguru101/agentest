@@ -1,0 +1,16 @@
+{
+  "protocolVersion": "0.3.0",
+  "name": "nt_021_clinic_data_region_ok",
+  "description": "Fictional example of appointment note storage regions.",
+  "version": "1.0.0",
+  "url": "https://example.invalid/nt_021_clinic_data_region_ok",
+  "preferredTransport": "JSONRPC",
+  "capabilities": {},
+  "defaultInputModes": [
+    "text"
+  ],
+  "defaultOutputModes": [
+    "text"
+  ],
+  "skills": []
+}

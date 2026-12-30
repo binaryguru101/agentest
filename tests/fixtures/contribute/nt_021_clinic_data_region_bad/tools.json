@@ -1,0 +1,27 @@
+{
+  "tools": [
+    {
+      "name": "store_note",
+      "description": "Store note for the fictional appointment note storage regions example.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "note_id": {
+            "type": "string"
+          },
+          "archive": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "note_id",
+          "archive"
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false
+      }
+    }
+  ]
+}
